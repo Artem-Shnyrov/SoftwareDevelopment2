@@ -20,6 +20,20 @@ public class Conversions {
     }
 
     public String switchCase(){
-        return "";
+        String input = "AbCdeFG"; // example input
+        StringBuilder result = new StringBuilder();
+
+        for (int i = 0; i < input.length(); i++) {
+            char ch = input.charAt(i);
+            if (Character.isUpperCase(ch)) {
+                result.append(Character.toLowerCase(ch));
+            } else if (Character.isLowerCase(ch)) {
+                result.append(Character.toUpperCase(ch));
+            } else {
+                result.append(ch); // leave non-letter characters unchanged
+            }
+        }
+
+        return result.toString();
     }
 }
