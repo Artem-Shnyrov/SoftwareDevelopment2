@@ -50,4 +50,11 @@ public class ConversionsTest {
         assertEquals("-213", conversion.integerToString(val2));
         assertEquals("0", conversion.integerToString(val3));
     }
+
+    @Test
+    public void switchCase(){
+        Conversions conversion = new Conversions();
+
+        assertEquals("aBcDEfg", conversion.switchCase());
+    }
 }
