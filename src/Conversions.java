@@ -4,7 +4,7 @@ public class Conversions {
     }
 
     public double dollarToEuro(double dollar){
-        return 0.0;
+        return dollar * 0.85;
     }
 
     public int stringToInteger(String val){
