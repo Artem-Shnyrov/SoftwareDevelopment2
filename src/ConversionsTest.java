@@ -26,4 +26,16 @@ public class ConversionsTest {
         assertEquals(-61.03, conversion.dollarToEuro(dollar2), 0.05);
         assertEquals(0.0, conversion.dollarToEuro(dollar3), 0);
     }
+
+    @Test
+    public void stringToInteger(){
+        Conversions conversion = new Conversions();
+        String val1 = "123";
+        String val2 = "-72";
+        String val3 = "abc";
+
+        assertEquals(123, conversion.stringToInteger(val1));
+        assertEquals(-72, conversion.stringToInteger(val2));
+        assertEquals(0, conversion.stringToInteger(val3));
+    }
 }
