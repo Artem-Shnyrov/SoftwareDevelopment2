@@ -8,7 +8,11 @@ public class Conversions {
     }
 
     public int stringToInteger(String val){
-        return 0;
+        try{
+            return Integer.parseInt(val);
+        }catch (NumberFormatException e){
+            return 0;
+        }
     }
 
     public String integerToString(int val){
