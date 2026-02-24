@@ -1,6 +1,6 @@
 public class Conversions {
     public double euroToDollar(double euro){
-        return 0.0;
+        return euro * 1.18;
     }
 
     public double dollarToEuro(double dollar){
