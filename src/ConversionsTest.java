@@ -14,4 +14,12 @@ public class ConversionsTest {
         assertEquals(-295.472, conversion.euroToDollar(euro2), 0.05);
         assertEquals(0.0, conversion.euroToDollar(euro3), 0);
     }
+
+    @Test
+    public void dollarToEuro(){
+        Conversions conversion = new Conversions();
+        double dollar1 = 56.34;
+
+        assertEquals(47.889, conversion.dollarToEuro(dollar1));
+    }
 }
