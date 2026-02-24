@@ -38,4 +38,16 @@ public class ConversionsTest {
         assertEquals(-72, conversion.stringToInteger(val2));
         assertEquals(0, conversion.stringToInteger(val3));
     }
+
+    @Test
+    public void integerToString(){
+        Conversions conversion = new Conversions();
+        int val1 = 123;
+        int val2 = -213;
+        int val3 = 0;
+
+        assertEquals("123", conversion.integerToString(val1));
+        assertEquals("-213", conversion.integerToString(val2));
+        assertEquals("0", conversion.integerToString(val3));
+    }
 }
