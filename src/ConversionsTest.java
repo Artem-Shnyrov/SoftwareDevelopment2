@@ -8,8 +8,10 @@ public class ConversionsTest {
         Conversions conversion = new Conversions();
         double euro1 = 100.50;
         double euro2 = -250.40;
+        double euro3 = 0.0;
 
         assertEquals(118.59, conversion.euroToDollar(euro1));
         assertEquals(-295.472, conversion.euroToDollar(euro2));
+        assertEquals(0.0, conversion.euroToDollar(euro3));
     }
 }
