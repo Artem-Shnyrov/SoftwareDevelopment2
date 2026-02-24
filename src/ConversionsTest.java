@@ -1,2 +1,13 @@
+import org.junit.Test;
+
+import static org.junit.Assert.assertEquals;
+
 public class ConversionsTest {
+    @Test
+    public void euroToDollar(){
+        Conversions conversion = new Conversions();
+        double euro1 = 100.50;
+
+        assertEquals(118.59, conversion.euroToDollar(euro1));
+    }
 }
