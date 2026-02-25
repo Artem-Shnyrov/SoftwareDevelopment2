@@ -20,7 +20,7 @@ public class Conversions {
     }
 
     public String switchCase(){
-        String input = "HELLO"; // example input
+        String input = "123abcXYZ"; // example input
         StringBuilder result = new StringBuilder();
 
         for (int i = 0; i < input.length(); i++) {
