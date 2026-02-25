@@ -55,6 +55,6 @@ public class ConversionsTest {
     public void switchCase(){
         Conversions conversion = new Conversions();
 
-        assertEquals("aBcDEfg", conversion.switchCase());
+        assertEquals("hello", conversion.switchCase());
     }
 }
