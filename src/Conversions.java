@@ -1,3 +1,5 @@
+//Artem Shnyrov 3165208
+
 public class Conversions {
     public double euroToDollar(double euro){
         return euro * 1.18;
